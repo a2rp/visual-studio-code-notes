@@ -60,7 +60,7 @@ These notes are for students, new programmers, and developers who want to become
 | 028 | [Web development: HTML, CSS, and JavaScript](chapters/028-web-development-html-css-and-javascript.md) | Complete (examples; exercises solved) |
 | 029 | [Language-specific workflows](chapters/029-language-specific-workflows-dotnet-python-java-and-more.md) | Complete (examples; exercises solved) |
 | 030 | [Workbench layouts and editor customization](chapters/030-workbench-layouts-and-editor-customization.md) | Complete (examples; exercises solved) |
-| 031 | [Live Share and collaborative development](chapters/031-live-share-and-collaborative-development.md) | Planned |
+| 031 | [Live Share and collaborative development](chapters/031-live-share-and-collaborative-development.md) | Complete (examples; exercises solved) |
 | 032 | [Workspace Trust, security, secrets, and privacy](chapters/032-workspace-trust-security-secrets-and-privacy.md) | Planned |
 | 033 | [Accessibility, productivity, and workflows](chapters/033-accessibility-productivity-and-workflows.md) | Planned |
 | 034 | [Performance, troubleshooting, and recovery](chapters/034-performance-troubleshooting-and-recovery.md) | Planned |
