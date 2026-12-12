@@ -37,7 +37,7 @@ These notes are for students, new programmers, and developers who want to become
 | 005 | [Files, folders, projects, and workspaces](chapters/005-files-folders-projects-and-workspaces.md) | Complete (examples; exercises solved) |
 | 006 | [Editing basics, selection, and lines](chapters/006-editing-basics-selection-and-lines.md) | Complete (examples; exercises solved) |
 | 007 | [Navigation, symbols, and code outlining](chapters/007-navigation-symbols-and-code-outlining.md) | Complete (examples; exercises solved) |
-| 008 | [Multi-cursor, refactoring, and code actions](chapters/008-multicursor-refactoring-and-code-actions.md) | Planned |
+| 008 | [Multi-cursor, refactoring, and code actions](chapters/008-multicursor-refactoring-and-code-actions.md) | Complete (examples; exercises solved) |
 | 009 | [Search, replace, and regular expressions](chapters/009-search-replace-and-regular-expressions.md) | Planned |
 | 010 | [Settings scopes and settings JSON](chapters/010-settings-scopes-and-settings-json.md) | Planned |
 | 011 | [Profiles, Settings Sync, and portability](chapters/011-profiles-settings-sync-and-portability.md) | Planned |
