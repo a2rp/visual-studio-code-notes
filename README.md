@@ -67,7 +67,7 @@ These notes are for students, new programmers, and developers who want to become
 | 035 | [Command-line interface and automation](chapters/035-command-line-interface-and-automation.md) | Complete (examples; exercises solved) |
 | 036 | [Extension development and customization API](chapters/036-extension-development-and-customization-api.md) | Complete (examples; exercises solved) |
 | 037 | [Capstone: setup to shipping](chapters/037-capstone-project-from-setup-to-shipping.md) | Complete (examples; exercises solved) |
-| 038 | [Quick reference, glossary, and further learning](chapters/038-quick-reference-glossary-and-further-learning.md) | Planned |
+| 038 | [Quick reference, glossary, and further learning](chapters/038-quick-reference-glossary-and-further-learning.md) | Complete (examples; exercises solved) |
 
 ## Prerequisites and tools
 
