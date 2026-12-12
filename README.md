@@ -33,7 +33,7 @@ These notes are for students, new programmers, and developers who want to become
 | 001 | [VS Code overview and editor concepts](chapters/001-vs-code-overview-and-editor-concepts.md) | Complete (examples; exercises solved) |
 | 002 | [Installation, updates, and platforms](chapters/002-installation-updates-and-platforms.md) | Complete (examples; exercises solved) |
 | 003 | [First launch and workbench tour](chapters/003-first-launch-and-workbench-tour.md) | Complete (examples; exercises solved) |
-| 004 | [Command Palette, Quick Open, and Activity Bar](chapters/004-command-palette-quick-open-and-activity-bar.md) | Planned |
+| 004 | [Command Palette, Quick Open, and Activity Bar](chapters/004-command-palette-quick-open-and-activity-bar.md) | Complete (examples; exercises solved) |
 | 005 | [Files, folders, projects, and workspaces](chapters/005-files-folders-projects-and-workspaces.md) | Planned |
 | 006 | [Editing basics, selection, and lines](chapters/006-editing-basics-selection-and-lines.md) | Planned |
 | 007 | [Navigation, symbols, and code outlining](chapters/007-navigation-symbols-and-code-outlining.md) | Planned |
