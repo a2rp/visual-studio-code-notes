@@ -49,7 +49,7 @@ These notes are for students, new programmers, and developers who want to become
 | 017 | [Snippets, Emmet, and reusable code](chapters/017-snippets-emmet-and-reusable-code.md) | Complete (examples; exercises solved) |
 | 018 | [Integrated terminal, shells, and environments](chapters/018-integrated-terminal-shells-and-environments.md) | Complete (examples; exercises solved) |
 | 019 | [Tasks, builds, and automation](chapters/019-tasks-builds-and-automation.md) | Complete (examples; exercises solved) |
-| 020 | [Source Control, Git, and merge conflicts](chapters/020-source-control-git-and-merge-conflicts.md) | Planned |
+| 020 | [Source Control, Git, and merge conflicts](chapters/020-source-control-git-and-merge-conflicts.md) | Complete (examples; exercises solved) |
 | 021 | [GitHub pull requests, issues, and Copilot workflows](chapters/021-github-pull-requests-issues-and-copilot-workflows.md) | Planned |
 | 022 | [Debugging, breakpoints, and launch configurations](chapters/022-debugging-breakpoints-and-launch-configurations.md) | Planned |
 | 023 | [Testing workflows and test discovery](chapters/023-testing-workflows-and-test-discovery.md) | Planned |
