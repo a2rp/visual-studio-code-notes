@@ -46,7 +46,7 @@ These notes are for students, new programmers, and developers who want to become
 | 014 | [Extensions Marketplace and management](chapters/014-extensions-marketplace-installation-and-management.md) | Complete (examples; exercises solved) |
 | 015 | [Language support, IntelliSense, and language servers](chapters/015-language-support-intellisense-and-language-servers.md) | Complete (examples; exercises solved) |
 | 016 | [Formatting, linting, and diagnostics](chapters/016-formatting-linting-and-diagnostics.md) | Complete (examples; exercises solved) |
-| 017 | [Snippets, Emmet, and reusable code](chapters/017-snippets-emmet-and-reusable-code.md) | Planned |
+| 017 | [Snippets, Emmet, and reusable code](chapters/017-snippets-emmet-and-reusable-code.md) | Complete (examples; exercises solved) |
 | 018 | [Integrated terminal, shells, and environments](chapters/018-integrated-terminal-shells-and-environments.md) | Planned |
 | 019 | [Tasks, builds, and automation](chapters/019-tasks-builds-and-automation.md) | Planned |
 | 020 | [Source Control, Git, and merge conflicts](chapters/020-source-control-git-and-merge-conflicts.md) | Planned |
