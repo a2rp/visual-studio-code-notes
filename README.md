@@ -41,7 +41,7 @@ These notes are for students, new programmers, and developers who want to become
 | 009 | [Search, replace, and regular expressions](chapters/009-search-replace-and-regular-expressions.md) | Complete (examples; exercises solved) |
 | 010 | [Settings scopes and settings JSON](chapters/010-settings-scopes-and-settings-json.md) | Complete (examples; exercises solved) |
 | 011 | [Profiles, Settings Sync, and portability](chapters/011-profiles-settings-sync-and-portability.md) | Complete (examples; exercises solved) |
-| 012 | [Themes, icons, and accessibility options](chapters/012-themes-icons-and-accessibility-options.md) | Planned |
+| 012 | [Themes, icons, and accessibility options](chapters/012-themes-icons-and-accessibility-options.md) | Complete (examples; exercises solved) |
 | 013 | [Keyboard shortcuts and keybinding customization](chapters/013-keyboard-shortcuts-and-keybinding-customization.md) | Planned |
 | 014 | [Extensions Marketplace and management](chapters/014-extensions-marketplace-installation-and-management.md) | Planned |
 | 015 | [Language support, IntelliSense, and language servers](chapters/015-language-support-intellisense-and-language-servers.md) | Planned |
