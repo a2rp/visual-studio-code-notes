@@ -55,7 +55,7 @@ These notes are for students, new programmers, and developers who want to become
 | 023 | [Testing workflows and test discovery](chapters/023-testing-workflows-and-test-discovery.md) | Complete (examples; exercises solved) |
 | 024 | [Markdown preview and documentation workflows](chapters/024-markdown-preview-and-documentation-workflows.md) | Complete (examples; exercises solved) |
 | 025 | [Notebooks and data-science workflows](chapters/025-notebooks-and-data-science-workflows.md) | Complete (examples; exercises solved) |
-| 026 | [Remote development: WSL, SSH, and tunnels](chapters/026-remote-development-wsl-ssh-and-tunnels.md) | Planned |
+| 026 | [Remote development: WSL, SSH, and tunnels](chapters/026-remote-development-wsl-ssh-and-tunnels.md) | Complete (examples; exercises solved) |
 | 027 | [Dev Containers and containerized workspaces](chapters/027-dev-containers-and-containerized-workspaces.md) | Planned |
 | 028 | [Web development: HTML, CSS, and JavaScript](chapters/028-web-development-html-css-and-javascript.md) | Planned |
 | 029 | [Language-specific workflows](chapters/029-language-specific-workflows-dotnet-python-java-and-more.md) | Planned |
