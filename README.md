@@ -61,7 +61,7 @@ These notes are for students, new programmers, and developers who want to become
 | 029 | [Language-specific workflows](chapters/029-language-specific-workflows-dotnet-python-java-and-more.md) | Complete (examples; exercises solved) |
 | 030 | [Workbench layouts and editor customization](chapters/030-workbench-layouts-and-editor-customization.md) | Complete (examples; exercises solved) |
 | 031 | [Live Share and collaborative development](chapters/031-live-share-and-collaborative-development.md) | Complete (examples; exercises solved) |
-| 032 | [Workspace Trust, security, secrets, and privacy](chapters/032-workspace-trust-security-secrets-and-privacy.md) | Planned |
+| 032 | [Workspace Trust, security, secrets, and privacy](chapters/032-workspace-trust-security-secrets-and-privacy.md) | Complete (examples; exercises solved) |
 | 033 | [Accessibility, productivity, and workflows](chapters/033-accessibility-productivity-and-workflows.md) | Planned |
 | 034 | [Performance, troubleshooting, and recovery](chapters/034-performance-troubleshooting-and-recovery.md) | Planned |
 | 035 | [Command-line interface and automation](chapters/035-command-line-interface-and-automation.md) | Planned |
