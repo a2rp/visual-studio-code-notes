@@ -43,7 +43,7 @@ These notes are for students, new programmers, and developers who want to become
 | 011 | [Profiles, Settings Sync, and portability](chapters/011-profiles-settings-sync-and-portability.md) | Complete (examples; exercises solved) |
 | 012 | [Themes, icons, and accessibility options](chapters/012-themes-icons-and-accessibility-options.md) | Complete (examples; exercises solved) |
 | 013 | [Keyboard shortcuts and keybinding customization](chapters/013-keyboard-shortcuts-and-keybinding-customization.md) | Complete (examples; exercises solved) |
-| 014 | [Extensions Marketplace and management](chapters/014-extensions-marketplace-installation-and-management.md) | Planned |
+| 014 | [Extensions Marketplace and management](chapters/014-extensions-marketplace-installation-and-management.md) | Complete (examples; exercises solved) |
 | 015 | [Language support, IntelliSense, and language servers](chapters/015-language-support-intellisense-and-language-servers.md) | Planned |
 | 016 | [Formatting, linting, and diagnostics](chapters/016-formatting-linting-and-diagnostics.md) | Planned |
 | 017 | [Snippets, Emmet, and reusable code](chapters/017-snippets-emmet-and-reusable-code.md) | Planned |
