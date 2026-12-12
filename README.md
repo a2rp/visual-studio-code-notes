@@ -58,7 +58,7 @@ These notes are for students, new programmers, and developers who want to become
 | 026 | [Remote development: WSL, SSH, and tunnels](chapters/026-remote-development-wsl-ssh-and-tunnels.md) | Complete (examples; exercises solved) |
 | 027 | [Dev Containers and containerized workspaces](chapters/027-dev-containers-and-containerized-workspaces.md) | Complete (examples; exercises solved) |
 | 028 | [Web development: HTML, CSS, and JavaScript](chapters/028-web-development-html-css-and-javascript.md) | Complete (examples; exercises solved) |
-| 029 | [Language-specific workflows](chapters/029-language-specific-workflows-dotnet-python-java-and-more.md) | Planned |
+| 029 | [Language-specific workflows](chapters/029-language-specific-workflows-dotnet-python-java-and-more.md) | Complete (examples; exercises solved) |
 | 030 | [Workbench layouts and editor customization](chapters/030-workbench-layouts-and-editor-customization.md) | Planned |
 | 031 | [Live Share and collaborative development](chapters/031-live-share-and-collaborative-development.md) | Planned |
 | 032 | [Workspace Trust, security, secrets, and privacy](chapters/032-workspace-trust-security-secrets-and-privacy.md) | Planned |
